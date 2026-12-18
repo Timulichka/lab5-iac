@@ -1,0 +1,19 @@
+# Terraform: local working data, state files and saved plans never go to Git
+# (state may hold secrets and resource IDs; .terraform.lock.hcl IS committed)
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+tfplan
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+*.tfvars.json
+
+# leftovers of failed runs, kept only on this PC
+_old/
